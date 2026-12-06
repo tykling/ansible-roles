@@ -64,5 +64,8 @@ webserver("{{ dnsdist_web_mgmt_v4_listen_ip }}:{{ dnsdist_web_mgmt_v4_listen_por
 webserver("[{{ dnsdist_web_mgmt_v6_listen_ip }}]:{{ dnsdist_web_mgmt_v4_listen_port }}")
 setWebserverConfig({password="{{ dnsdist_web_password_hash }}", apiKey="{{ dnsdist_web_apikey_hash }}", acl="{{ dnsdist_web_acl|join(',') }}"})
 
+-- Syslog facility
+setSyslogFacility("LOCAL5")
+
 -- custom config below here
 {{ dnsdist_extra_config|default("") }}

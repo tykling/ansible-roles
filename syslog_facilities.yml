@@ -7,7 +7,6 @@
   - postgres
   - powerdns-recursor
   - powerdns-auth
-  - dnsdist
 
 - local1:
   - rt_server
@@ -30,6 +29,7 @@
   - prometheus
   - ansible
   - roundcube_server
+  - dnsdist
 
 - local6:
   - isc_dhcpd_server
