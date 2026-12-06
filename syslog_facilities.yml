@@ -36,6 +36,7 @@
   - mediawiki_server
   - nfsen_server
   - certgrinderd
+  - bind querylog
 
 - local7:
   - nginx_server

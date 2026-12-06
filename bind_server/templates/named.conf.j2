@@ -366,7 +366,6 @@ logging {
     category cname { null; };
     category config { null; };
     category database { null; };
-    category delegation-only { null; };
     category dispatch { null; };
     category dnssec { null; };
     category dnstap { null; };
@@ -377,7 +376,7 @@ logging {
     category notify { null; };
     category query-errors { null; };
 {% if bind_querylog %}
-    category queries { channel_local5; };
+    category queries { channel_local6; };
 {% else %}
     category queries { null; };
 {% endif %}
