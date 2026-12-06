@@ -13,8 +13,8 @@
     supervisord_programs:
       - name: "bind_exporter"
         comment: "run prometheus bind_exporter"
-        command: "/usr/local/bin/bind_exporter --bind.stats-url {{  bind_statsurl }} --bind.stats-groups 'server,view,tasks'"
-        user: "0"
+        command: "/usr/local/bin/bind_exporter --bind.stats-url {{  bind_statsurl }}"
+        user: "nobody"
     supervisord_extra_programs: []
 
 - name: "Create exporter_exporter.d config file for bind_exporter"
