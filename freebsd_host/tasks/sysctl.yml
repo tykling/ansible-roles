@@ -28,3 +28,10 @@
     line: "net.inet.ip.random_id=1"
     state: "present"
 
+- name: "Set custom ICMP4 limit in /etc/sysctl.conf"
+  lineinfile:
+    dest: "/etc/sysctl.conf"
+    regexp: "^net.inet.icmp.icmplim="
+    line: "net.inet.icmp.icmplim={{ sysctl_icmp4_limit }}"
+    state: "present"
+  when: sysctl_icmp4_limit is defined
